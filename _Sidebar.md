@@ -1,8 +1,8 @@
 **ExplorADV**
 
 - [Accueil](Home)
-- [Carte et exploration](carte-exploration)
-- [Sentiers](sentiers)
-- [Session de conduite](session-conduite)
-- [Cartes hors-ligne](cartes-hors-ligne)
-- [Communaute](communaute)
+- [Carte et exploration](Carte-et-exploration)
+- [Sentiers](Sentiers)
+- [Session de conduite](Session-de-conduite)
+- [Cartes hors-ligne](Cartes-hors-ligne)
+- [Communaute](Communaute)

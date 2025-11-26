@@ -2,11 +2,11 @@ ExplorADV est une application de navigation pour l'exploration de sentiers. Ce g
 
 ## Sections
 
-- [Carte et exploration](carte-exploration) - Naviguer sur la carte, filtrer les couches, consulter les points d'interet
-- [Sentiers](sentiers) - Consulter la liste des sentiers et leurs details
-- [Session de conduite](session-conduite) - Demarrer une session, suivre votre progression en temps reel
-- [Cartes hors-ligne](cartes-hors-ligne) - Telecharger les cartes pour une utilisation sans connexion
-- [Communaute](communaute) - Consulter les nouvelles et publications
+- [Carte et exploration](Carte-et-exploration) - Naviguer sur la carte, filtrer les couches, consulter les points d'interet
+- [Sentiers](Sentiers) - Consulter la liste des sentiers et leurs details
+- [Session de conduite](Session-de-conduite) - Demarrer une session, suivre votre progression en temps reel
+- [Cartes hors-ligne](Cartes-hors-ligne) - Telecharger les cartes pour une utilisation sans connexion
+- [Communaute](Communaute) - Consulter les nouvelles et publications
 
 ## Prerequis
 
