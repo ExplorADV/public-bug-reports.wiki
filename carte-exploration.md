@@ -1,5 +1,3 @@
-# Carte et exploration
-
 ## Navigation sur la carte
 
 La carte est l'ecran principal de l'application. Vous pouvez:

@@ -1,5 +1,3 @@
-# Communaute
-
 ## Acceder aux nouvelles
 
 Appuyez sur l'icone de megaphone en bas a gauche de la carte pour ouvrir la section communaute.

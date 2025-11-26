@@ -1,5 +1,3 @@
-# ExplorADV - Guide utilisateur
-
 ExplorADV est une application de navigation pour l'exploration de sentiers. Ce guide presente les principales fonctionnalites de l'application.
 
 ## Sections

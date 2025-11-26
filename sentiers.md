@@ -1,5 +1,3 @@
-# Sentiers
-
 ## Acceder a la liste des sentiers
 
 Appuyez sur le bouton "Liste des sentiers" en bas de la carte pour afficher tous les sentiers disponibles.

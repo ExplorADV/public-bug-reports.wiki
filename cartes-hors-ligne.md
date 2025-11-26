@@ -1,5 +1,3 @@
-# Cartes hors-ligne
-
 ## Telechargement des cartes
 
 ExplorADV permet de telecharger les cartes pour une utilisation sans connexion internet.

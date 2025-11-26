@@ -1,5 +1,3 @@
-# Session de conduite
-
 ## Demarrer une session
 
 Pour demarrer une session de conduite:
